@@ -1,0 +1,19 @@
+# Godot generated files
+.godot/
+*.import
+
+# Export presets (generated per-machine)
+export_presets.cfg
+
+# C# / Mono
+.mono/
+*.sln
+*.csproj
+
+# Local scratch (never /tmp) and sim logs
+.scratch/
+tests/sim_log.txt
+
+# OS
+Thumbs.db
+.DS_Store
